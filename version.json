@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
-  "notas": "Primera versión con actualización automática",
-  "fecha": "2026-12-12 16:28",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.0.zip",
-  "sha256": "db05a3e490acd024a81157836c0295e871f1712867a568a797a8d353bf89895e",
-  "firma": "cEyjMbY5vE-1q_T2f2o7P4sTiZugjadKiaxp81_OWIK05gVejA3g1LgweujarNh6AWzEvgwzC1GgkDEVUwCDCw"
+  "version": "0.5.1",
+  "notas": "Los clips ahora salen del largo que eliges (30, 45, 60 o 90 segundos)",
+  "fecha": "2026-12-13 16:06",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.1.zip",
+  "sha256": "11ea210fa7a86ed362520e45948d55db8eb448cacddf4e7ce4481438fb3fb214",
+  "firma": "SQpM9cl5jhEbNweoxz0X9QOMDanjof8ZtaYXc_UPfZzjSYxH8UkqsgESt9kkwk6pUvY8xoxXX8X6s4jtu8-OBQ"
 }
