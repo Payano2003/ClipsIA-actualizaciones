@@ -1,8 +1,8 @@
 {
-  "version": "0.5.2",
-  "notas": "Gancho en frío: los clips empiezan con el momento más fuerte. Limpiar la voz: quita ruido de fondo y zumbidos.",
-  "fecha": "2026-12-13 16:38",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.2.zip",
-  "sha256": "3d21bd864fe43c849941cabd337409af2e4e4ced3ce58a0fc74d8d8c183d898b",
-  "firma": "3tFXp0FwB76qksHXDXvUb2n1NpKzBEiZ_fVFwy-LuD0LkIOw55jEiRu9hzuwu0eJ33upud8xKu2LrvV0MRiQAA"
+  "version": "0.5.3",
+  "notas": "La voz ahora va sincronizada con la imagen (antes se corría con el gancho, la velocidad y limpiar voz). También en cámara lenta y cortes del editor.",
+  "fecha": "2026-12-13 18:25",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.3.zip",
+  "sha256": "d5bf9585da5284efd615690e8c326c4a389eb0f7f24e9da3cedcdf82b1289f63",
+  "firma": "-EtNpFqWkydQwhOYpPnuuGiQCshUTt4Ko7jsWHAkG4xZxs3o3DuHGmYmSYWlpb0pDVd6_YasX9eO_GMx4RaUCg"
 }
