@@ -1,8 +1,8 @@
 {
-  "version": "0.5.4",
-  "notas": "Los clips salen del largo que pides (también en canciones y directos con pausas). Nuevo botón «Videos que ya usé» para sacarle clips otra vez a un video con otra edición.",
-  "fecha": "2026-12-13 19:17",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.4.zip",
-  "sha256": "a8ef5467e9270251a1a4f032f28c754cadb53d734feb7fb45d7da39bbd317195",
-  "firma": "-QekyG0p79RbDTgsgR1V5bgiUA_d6zc_tWO045V2vKUKk1ypDKtHYvwIg7BaOm7EXGwJEJCYEdBbnlg5n0hlAg"
+  "version": "0.5.5",
+  "notas": "Nuevo: Editor de frases (botón ✍️ Frases). Escribe una frase o pide ideas a la IA, elige un video de fondo, filtro de color, estilo de letra y música, y crea videos de frases verticales para TikTok, Reels y Shorts.",
+  "fecha": "2026-12-13 19:53",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.5.zip",
+  "sha256": "bc28191ed0a09f080c731201b404a1ab00e1ba728a4b909cac70db4b2a33c2c5",
+  "firma": "V8mZH5XrZ2iPUp0XtetAAQw_CCKq8sAxFUVj8xdO4HpJCtAFL7Aw6mf0AL5ddbatA9C17BM9M9cMmq-zuOmdDw"
 }
