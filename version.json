@@ -1,8 +1,8 @@
 {
-  "version": "0.5.1",
-  "notas": "Los clips ahora salen del largo que eliges (30, 45, 60 o 90 segundos)",
-  "fecha": "2026-12-13 16:06",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.1.zip",
-  "sha256": "11ea210fa7a86ed362520e45948d55db8eb448cacddf4e7ce4481438fb3fb214",
-  "firma": "SQpM9cl5jhEbNweoxz0X9QOMDanjof8ZtaYXc_UPfZzjSYxH8UkqsgESt9kkwk6pUvY8xoxXX8X6s4jtu8-OBQ"
+  "version": "0.5.2",
+  "notas": "Gancho en frío: los clips empiezan con el momento más fuerte. Limpiar la voz: quita ruido de fondo y zumbidos.",
+  "fecha": "2026-12-13 16:38",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.2.zip",
+  "sha256": "3d21bd864fe43c849941cabd337409af2e4e4ced3ce58a0fc74d8d8c183d898b",
+  "firma": "3tFXp0FwB76qksHXDXvUb2n1NpKzBEiZ_fVFwy-LuD0LkIOw55jEiRu9hzuwu0eJ33upud8xKu2LrvV0MRiQAA"
 }
