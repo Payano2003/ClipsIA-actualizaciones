@@ -1,8 +1,8 @@
 {
-  "version": "0.5.3",
-  "notas": "La voz ahora va sincronizada con la imagen (antes se corría con el gancho, la velocidad y limpiar voz). También en cámara lenta y cortes del editor.",
-  "fecha": "2026-12-13 18:25",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.3.zip",
-  "sha256": "d5bf9585da5284efd615690e8c326c4a389eb0f7f24e9da3cedcdf82b1289f63",
-  "firma": "-EtNpFqWkydQwhOYpPnuuGiQCshUTt4Ko7jsWHAkG4xZxs3o3DuHGmYmSYWlpb0pDVd6_YasX9eO_GMx4RaUCg"
+  "version": "0.5.4",
+  "notas": "Los clips salen del largo que pides (también en canciones y directos con pausas). Nuevo botón «Videos que ya usé» para sacarle clips otra vez a un video con otra edición.",
+  "fecha": "2026-12-13 19:17",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.5.4.zip",
+  "sha256": "a8ef5467e9270251a1a4f032f28c754cadb53d734feb7fb45d7da39bbd317195",
+  "firma": "-QekyG0p79RbDTgsgR1V5bgiUA_d6zc_tWO045V2vKUKk1ypDKtHYvwIg7BaOm7EXGwJEJCYEdBbnlg5n0hlAg"
 }
