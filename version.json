@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "notas": "ClipsIA Pro de E&J PAYANO. Nuevo: la IA elige los mejores clips y les escribe título y descripción para TikTok, con sugerencias para mejorar. Largo «TikTok +1 min» (65-95 s). Clave de Claude opcional. Radar de canales (📡 Radar). Claves guardadas seguras en Windows. Modo Demo con marca de agua.",
-  "fecha": "2026-12-16 17:55",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.0.zip",
-  "sha256": "5af3699e4c1b593283d7b7a3c685b2496ed95cc8173d80a6b5b74daf883655cc",
-  "firma": "EEUG1nWp2eeRKDrPnHeiZ1fqkRAaQK9tv8CGNMF8r-QHXkWYsYOS5sB1KgSNEDwSvNoGD8UFOrwYuDQl24haBw"
+  "version": "0.6.1",
+  "notas": "Nuevo botón «📤 Subir a mano» en cada clip: abre TikTok Studio en tu navegador, te muestra el clip en la carpeta para arrastrarlo y deja la descripción con hashtags copiada (pégala con Ctrl + V).",
+  "fecha": "2026-12-16 18:33",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.1.zip",
+  "sha256": "a2ef9d9d8e6224b5b98c36f0431a75935503c5866554bc4a731b86a8bef917b9",
+  "firma": "fAM_mACMapmZb4uTTYgz4c2h5IzeJwThPXDt9cUfpb24F5QGvdAQBxSg_bIp4I8hUalzZjXMCXtqzgw1WKrxAw"
 }
