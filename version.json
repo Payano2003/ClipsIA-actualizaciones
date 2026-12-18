@@ -1,8 +1,8 @@
 {
-  "version": "0.6.1",
-  "notas": "Nuevo botón «📤 Subir a mano» en cada clip: abre TikTok Studio en tu navegador, te muestra el clip en la carpeta para arrastrarlo y deja la descripción con hashtags copiada (pégala con Ctrl + V).",
-  "fecha": "2026-12-16 18:33",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.1.zip",
-  "sha256": "a2ef9d9d8e6224b5b98c36f0431a75935503c5866554bc4a731b86a8bef917b9",
-  "firma": "fAM_mACMapmZb4uTTYgz4c2h5IzeJwThPXDt9cUfpb24F5QGvdAQBxSg_bIp4I8hUalzZjXMCXtqzgw1WKrxAw"
+  "version": "0.6.2",
+  "notas": "Radar arreglado: ya no se traba con links copiados del teléfono (?si=), avisa si YouTube frena la conexión y no baja videos viejos al agregar un canal.",
+  "fecha": "2026-12-17 21:48",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.2.zip",
+  "sha256": "29c26b894c482f00637a544f02a6ddfbfb0f01bc6c8ea2e10027b637b5520c7d",
+  "firma": "_oUtdzzFc4tDeIkndZ7ssBaSzfWH7WGGkOLMFUMkVS3gSd4C-Cy2-GOd-JKnOdVbsmfOiplwz0XKl7jG29C8DA"
 }
