@@ -1,8 +1,8 @@
 {
-  "version": "0.6.5",
-  "notas": "Las portadas ahora salen en la lista de clips. Nuevo: la portada va un instante al inicio del video, así en TikTok y Shorts (en «Editar portada») solo dejas la barra al principio. Se puede apagar en «🎨 Edición...» → «Portada al inicio del video».",
-  "fecha": "2026-12-18 00:01",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.5.zip",
-  "sha256": "866f43c2a2d7b68d3b3d003ec3be9aa641fe24d2b5239b4c2475f2ccca6742e6",
-  "firma": "LNa55XObkkrjt3FI5eQYCKyVUWIS6_1T8KFzRELm6EH5xTt0hb4vg24XktXvP7lecDBAWMmRGUEwehAuZQ3-Bg"
+  "version": "0.6.6",
+  "notas": "Nuevo apartado Membresía (candado 🔐 y ⚙ Ajustes): ver los días que quedan, precio en dólares (US$5.99) o pesos (RD$380), cómo pagar por transferencia a Banco Popular o Banreservas, escribir por WhatsApp o correo y activar la clave.",
+  "fecha": "2026-12-18 02:01",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.6.zip",
+  "sha256": "bd5eaf7f3c156574631503f709c5752895228d74b4b6380d39da84effa4e6680",
+  "firma": "vR6S0fJeGwHmwT-FDM4BxK0HvQ-rXu-KhffP4p0rU_1tuQ0OY4BfJo6dJwAyejw_brXnPJ2Hga5saaOz8PwwAA"
 }
