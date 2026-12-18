@@ -1,8 +1,8 @@
 {
-  "version": "0.6.3",
-  "notas": "Radar arreglado: ya no se traba con links copiados del teléfono (?si=), avisa si YouTube frena la conexión y no baja videos viejos al agregar un canal.",
-  "fecha": "2026-12-17 21:49",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.3.zip",
-  "sha256": "45b34c0777a33ae02c20c9c309c71c1f5e7075f236f354836cbc44f940fbc76f",
-  "firma": "_PhrlXTT1Jw6ge47FOJq0OVd00vqpzWC1Z13L64hk7akqzrG0dg4-ExaCFqW17Uadu2snLI-9uB1JLZa2-D2BQ"
+  "version": "0.6.4",
+  "notas": "Portadas nuevas: la IA escribe 3 títulos (curiosidad, pregunta y directo), elige sola la foto más nítida con una cara y arma una portada llamativa con etiqueta y palabra en color. En el editor (✏️ → Textos y portada) eliges el título con un clic, pides otros 3 o cambias la foto.",
+  "fecha": "2026-12-17 23:33",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.4.zip",
+  "sha256": "f61b2e9ebd9c1ffada1dc0e6205d8f7d464bbb1458106396ac41f2aa082a76e6",
+  "firma": "oB595HuVCa-PqEdhiTqiHSQnw5SbuCwGuIsdQ3pPV9jpBJeMtyRuJFjvnylIO4k6A5T4AVVTKLPlBM48jBNBBg"
 }
