@@ -1,8 +1,8 @@
 {
-  "version": "0.6.6",
-  "notas": "Nuevo apartado Membresía (candado 🔐 y ⚙ Ajustes): ver los días que quedan, precio en dólares (US$5.99) o pesos (RD$380), cómo pagar por transferencia a Banco Popular o Banreservas, escribir por WhatsApp o correo y activar la clave.",
-  "fecha": "2026-12-18 02:01",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.6.zip",
-  "sha256": "bd5eaf7f3c156574631503f709c5752895228d74b4b6380d39da84effa4e6680",
-  "firma": "vR6S0fJeGwHmwT-FDM4BxK0HvQ-rXu-KhffP4p0rU_1tuQ0OY4BfJo6dJwAyejw_brXnPJ2Hga5saaOz8PwwAA"
+  "version": "0.6.7",
+  "notas": "Sesión de YouTube (⚙ Ajustes): cuando YouTube pide confirmar que no eres un robot, ClipsIA usa sola la sesión de tu navegador con YouTube abierto, y si uno no sirve pasa al siguiente.",
+  "fecha": "2026-12-19 16:16",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.7.zip",
+  "sha256": "e765fbdefe261703ffdef85bb2c1ca2e6045dea3fbcba71af469c66c6437eb06",
+  "firma": "OcaVBklu64H136FsFl5Zo5_AD6YwnHIXYWu2iAQ5l6j98AWYHYRg1ZxREInERwzMxjqPZK-vLL9EKbCeFWKmDw"
 }
