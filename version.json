@@ -1,8 +1,8 @@
 {
-  "version": "0.6.7",
-  "notas": "Sesión de YouTube (⚙ Ajustes): cuando YouTube pide confirmar que no eres un robot, ClipsIA usa sola la sesión de tu navegador con YouTube abierto, y si uno no sirve pasa al siguiente.",
-  "fecha": "2026-12-19 16:16",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.7.zip",
-  "sha256": "e765fbdefe261703ffdef85bb2c1ca2e6045dea3fbcba71af469c66c6437eb06",
-  "firma": "OcaVBklu64H136FsFl5Zo5_AD6YwnHIXYWu2iAQ5l6j98AWYHYRg1ZxREInERwzMxjqPZK-vLL9EKbCeFWKmDw"
+  "version": "0.6.8",
+  "notas": "Cuando YouTube bloquea, ya no se cae todo: el video queda pausado y sigue con los demás, con opciones para cargar el video de tu PC o importar tu sesión de YouTube. Nueva carpeta input_videos, el programa de descargas se mantiene al día solo y arreglo en la búsqueda de actualizaciones.",
+  "fecha": "2026-12-25 19:31",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.8.zip",
+  "sha256": "f2688a82c98731618fc3b33144c9e2f9cde88b17948aa3ec4726a7766873dba9",
+  "firma": "J3jia_JnWl6BHDTZP8Iro9J-LaskR4lSm8s5Q4hZhdOv4BjGZYzXiTMB5o2bz8fYbhfvblgKvo0oy92CkvJrAQ"
 }
