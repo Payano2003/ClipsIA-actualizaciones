@@ -1,8 +1,8 @@
 {
-  "version": "0.6.8",
-  "notas": "Cuando YouTube bloquea, ya no se cae todo: el video queda pausado y sigue con los demás, con opciones para cargar el video de tu PC o importar tu sesión de YouTube. Nueva carpeta input_videos, el programa de descargas se mantiene al día solo y arreglo en la búsqueda de actualizaciones.",
-  "fecha": "2026-12-25 19:31",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.8.zip",
-  "sha256": "f2688a82c98731618fc3b33144c9e2f9cde88b17948aa3ec4726a7766873dba9",
-  "firma": "J3jia_JnWl6BHDTZP8Iro9J-LaskR4lSm8s5Q4hZhdOv4BjGZYzXiTMB5o2bz8fYbhfvblgKvo0oy92CkvJrAQ"
+  "version": "0.6.9",
+  "notas": "Nuevo: vigilante de la carpeta de OBS. Al terminar una grabación, ClipsIA saca los clips solo, de a un video, y salta los videos dañados. Se prende en ⚙ Ajustes → «🎥 Carpeta de OBS».",
+  "fecha": "2026-12-25 20:14",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.9.zip",
+  "sha256": "6c6c90c8949e2c0cb9774bc7305fc5a525de4d25cf306d6eb5710c9bd1a0314d",
+  "firma": "BnTwy24tCIUd0BEVE_errfPqBU1nvAbDYv_DzkoXSVYPKj_mEEbpNs9O_AiY-01FwXH65ys1Eie36vPqNXMFCw"
 }
