@@ -1,8 +1,8 @@
 {
-  "version": "0.6.9",
-  "notas": "Nuevo: vigilante de la carpeta de OBS. Al terminar una grabación, ClipsIA saca los clips solo, de a un video, y salta los videos dañados. Se prende en ⚙ Ajustes → «🎥 Carpeta de OBS».",
-  "fecha": "2026-12-25 20:14",
-  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.9.zip",
-  "sha256": "6c6c90c8949e2c0cb9774bc7305fc5a525de4d25cf306d6eb5710c9bd1a0314d",
-  "firma": "BnTwy24tCIUd0BEVE_errfPqBU1nvAbDYv_DzkoXSVYPKj_mEEbpNs9O_AiY-01FwXH65ys1Eie36vPqNXMFCw"
+  "version": "0.6.10",
+  "notas": "Radar mejorado: revisa un canal solo con «🔍 Revisar solo este», filtra la lista por canal y cada video trae su link para verlo (▶ Ver video), copiarlo (📋 Copiar link) o pasarlo arriba (📥 Pegar arriba). Ahora busca videos de 10 minutos o más, máximo 3 nuevos por canal.",
+  "fecha": "2026-12-31 15:47",
+  "zip": "https://raw.githubusercontent.com/Payano2003/ClipsIA-actualizaciones/main/clipsia-0.6.10.zip",
+  "sha256": "c7b4d4e19fef52527ad86ac6cc06970b0a4ec8336bc34513599cce534089fa0c",
+  "firma": "lHPxLzMVVvgvLG3Fa3vATCQjhY2hQNuOSsUGvClQXxG53PVypaXD2JRWZyvB3MjZoCNwnfr0gVMQT0P63_S2AQ"
 }
